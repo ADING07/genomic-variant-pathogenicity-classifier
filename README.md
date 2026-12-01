@@ -7,12 +7,12 @@
 ## File Names & Descriptions
 
 * **`project.ipynb`**: Interactive Jupyter demonstration notebook running end-to-end data loading, model training, evaluation, and case studies.
-* **`project.html`**: Exported HTML version of `project.ipynb` showing all executed cell outputs, confusion matrices, and ROC/PR curves.
+* **`project.html`**: Exported HTML version of `project.ipynb` showing all executed cell outputs, evaluation tables, and ROC/PR curves.
 * **`requirements.txt`**: List of required Python libraries (numpy, pandas, scikit-learn, matplotlib, torch, pyfaidx).
 * **`README.md`**: Project overview, file manifest, and reproduction instructions.
 * **`src/__init__.py`**: Python package initialization file for the core source module.
 * **`src/tokenization.py`**: Sequence decomposition routines for $k$-mer extraction (3-mers), mutation deltas ($\Delta = \text{alt} - \text{ref}$), and 1D CNN spatial one-hot tensors.
-* **`src/evaluate.py`**: Evaluation module computing 5-fold Stratified cross-validation metrics (Mean ± Std) for Accuracy, Precision, Recall, and ROC-AUC.
+* **`src/evaluate.py`**: Evaluation module computing 5-fold Stratified cross-validation metrics (Mean ± Std) for Accuracy, Precision, Recall, F1-Score, and ROC-AUC.
 * **`src/models/__init__.py`**: Model package initialization exposing Decision Tree and 1D CNN model classes.
 * **`src/models/baseline_model.py`**: Method 1 — Gradient Boosted Decision Tree classifier (`HistGradientBoostingClassifier` from scikit-learn) trained on $k$-mer frequency and mutation-delta features.
 * **`src/models/cnn_1d.py`**: Method 2 — Dual-head 1D Convolutional Neural Network (PyTorch) scanning spatial sequence windows and center mutation sites.

@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Large raw datasets (downloaded locally, not for GitHub)
+data/raw/
+data/processed/chr17_balanced_20k.csv
+
+# Keep the lightweight 5k dataset needed for the notebook
+!data/processed/chr17_balanced_5k.csv
+
+# Local environment / IDE
+.env
+.venv/
+env/
+venv/
+.vscode/
+
+# Course templates, working drafts, submission archive, and internal build scripts
+project.zip
+*.docx
+FINAL_REPORT_DRAFT.md
+CS184A - Project Proposal.pdf
+scripts/
